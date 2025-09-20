@@ -54,7 +54,7 @@ Il utilise le **React Context** pour la gestion d'état globale (produits et pan
 
 ---
 
-**Auteur** : Ousmane Marra  
+**Auteur** : Sco2000
 **Stack** : React 19, Vite, Tailwind, Axios, json-server
 
 ---
