@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  border: solid;
+  height: 100vh;
+  background-color: #f3f4f6;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+
